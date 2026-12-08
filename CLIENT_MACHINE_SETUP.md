@@ -1,5 +1,9 @@
 # Moving the site onto your own machine
 
+> **Already set up?** The `fairviewcommunitycenter` server is built and live.
+> To move that box onto the customer's network, where its IP address
+> changes, follow [SERVER_HANDOFF.md](SERVER_HANDOFF.md) instead of this guide.
+
 This is the runbook for moving Fairview Event Center onto a new machine you
 (the client) own and host — a box at your own location, on your own network.
 **This is a machine swap, not a new project setup:** the domain, the
