@@ -150,7 +150,7 @@
       <div id="google-signin-button" style="margin: 20px 0 0; text-align: center;"></div>
       <div class="login-divider"><span>or</span></div>
       <form (ngSubmit)="login()">
-        <label>Email<input type="email" name="adminLoginEmail" [(ngModel)]="adminEmail" required autocomplete="username"></label>
+        <label>Email or username<input type="text" name="adminLoginEmail" [(ngModel)]="adminEmail" required autocomplete="username" autocapitalize="none" spellcheck="false"></label>
         <label>Password<input type="password" name="adminLoginPassword" [(ngModel)]="adminPassword" required autocomplete="current-password"></label>
         <button class="publish" type="submit" [disabled]="adminLoginSubmitting">{{ adminLoginSubmitting ? 'Signing in…' : 'Sign in' }} <span>→</span></button>
       </form>
